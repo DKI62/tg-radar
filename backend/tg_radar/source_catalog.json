@@ -1,0 +1,8 @@
+[
+  {"id":"public-simon","name":"Simon Willison · technical entries","kind":"rss","url":"https://simonwillison.net/atom/entries/","category":"AI Agents"},
+  {"id":"public-python","name":"Python Insider","kind":"rss","url":"https://blog.python.org/feeds/posts/default?alt=rss","category":"Python"},
+  {"id":"public-codex","name":"OpenAI Codex · releases","kind":"github","url":"openai/codex","category":"Developer Tools"},
+  {"id":"public-mcp-servers","name":"MCP servers · releases","kind":"github","url":"modelcontextprotocol/servers","category":"MCP"},
+  {"id":"public-mcp-python","name":"MCP Python SDK · releases","kind":"github","url":"modelcontextprotocol/python-sdk","category":"MCP"},
+  {"id":"public-claude-code","name":"Claude Code · releases","kind":"github","url":"anthropics/claude-code","category":"Developer Tools"}
+]

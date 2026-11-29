@@ -1,0 +1,146 @@
+.digest-view-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  min-width: 0;
+  padding-block: 12px;
+}
+
+.digest-view-controls > label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+}
+
+.digest-view-controls > small,
+.digest-item .digest-item-meta,
+.digest-item-summary > span {
+  color: var(--muted-foreground);
+}
+
+.digest-stories,
+.digest-preview {
+  min-width: 0;
+}
+
+.digest-story {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.digest-screen .digest-item {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 4px 12px;
+}
+
+.digest-item-body {
+  display: grid;
+  min-width: 0;
+  gap: 6px;
+  overflow-wrap: anywhere;
+}
+
+.digest-item .digest-item-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  margin: 0;
+}
+
+.digest-item-meta > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.digest-screen .digest-item-title {
+  justify-self: start;
+  font-size: 1rem;
+}
+
+.digest-item .digest-item-summary,
+.digest-item .digest-item-why {
+  margin: 0;
+}
+
+.digest-item-summary > span {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.digest-item-links,
+.digest-item-actions,
+.digest-pages {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.digest-item-actions {
+  gap: 2px;
+  justify-content: end;
+}
+
+.digest-related {
+  padding: 8px 12px;
+  overflow-wrap: anywhere;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.digest-related > summary {
+  cursor: pointer;
+}
+
+.digest-related > article:first-of-type {
+  margin-top: 8px;
+}
+
+.digest-pages {
+  justify-content: center;
+  margin-block: 12px;
+}
+
+@media (max-width: 800px) {
+  .digest-screen .digest-item {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .digest-item-actions {
+    justify-content: end;
+    grid-row: 1;
+  }
+}
+
+.digest-export-help {
+  position: relative;
+}
+.digest-export-help summary {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  color: var(--primary);
+  list-style: none;
+  cursor: pointer;
+}
+.digest-export-help summary::-webkit-details-marker {
+  display: none;
+}
+.digest-export-help p {
+  position: absolute;
+  z-index: 3;
+  inset-inline-end: 0;
+  width: min(230px, 42vw);
+  margin-block-start: 6px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--elevated);
+}

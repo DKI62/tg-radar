@@ -1,0 +1,339 @@
+{
+  "items": [
+    {
+      "id": "demo-001",
+      "title": "OpenAI Agents SDK (Python)",
+      "summary": "Официальный Python SDK для разработки AI-агентов с инструментами, трассировкой и готовыми интеграциями.",
+      "sourceId": "openai / agents",
+      "sourceType": "GitHub",
+      "publishedAt": "2026-10-29T19:30:00+03:00",
+      "category": "AI Agents",
+      "priority": "high",
+      "reviewStatus": "new",
+      "collections": [
+        "windows_automation",
+        "python_dev"
+      ],
+      "interesting": true,
+      "favorite": false,
+      "digestSelected": true,
+      "verified": false,
+      "notes": "",
+      "why": "Может упростить исследование инструментов и подготовку небольших технических экспериментов. Практическая польза и совместимость ещё не проверены.",
+      "githubUrl": "https://github.com/openai/openai-agents-python",
+      "docsUrl": "https://openai.github.io/openai-agents-python/",
+      "articleLinks": [
+        {
+          "type": "link",
+          "text": "Документация OpenAI Agents SDK",
+          "href": "https://openai.github.io/openai-agents-python/"
+        }
+      ]
+    },
+    {
+      "id": "demo-002",
+      "title": "Cursor: редактор с агентным режимом",
+      "summary": "Сценарий обзора редактора: поддержка MCP, работа с кодовой базой и контроль изменений.",
+      "sourceId": "Dev tools · demo",
+      "sourceType": "Telegram",
+      "publishedAt": "2026-10-29T19:05:00+03:00",
+      "category": "Developer Tools",
+      "priority": "high",
+      "reviewStatus": "new",
+      "collections": [],
+      "interesting": true,
+      "favorite": false,
+      "digestSelected": false,
+      "verified": false,
+      "notes": "",
+      "why": "Может упростить исследование инструментов и подготовку небольших технических экспериментов. Практическая польза и совместимость ещё не проверены.",
+      "articleLinks": []
+    },
+    {
+      "id": "demo-003",
+      "title": "SmallLM — компактная open-source модель",
+      "summary": "Учебный пример небольшой языковой модели для экспериментов на локальном компьютере.",
+      "sourceId": "Model notes · demo",
+      "sourceType": "Website",
+      "publishedAt": "2026-10-29T18:30:00+03:00",
+      "category": "LLM",
+      "priority": "medium",
+      "reviewReason": "Technical verification required",
+      "reviewStatus": "needs_review",
+      "collections": [],
+      "interesting": false,
+      "favorite": false,
+      "digestSelected": false,
+      "verified": false,
+      "notes": "",
+      "why": "Может упростить исследование инструментов и подготовку небольших технических экспериментов. Практическая польза и совместимость ещё не проверены.",
+      "articleLinks": []
+    },
+    {
+      "id": "demo-004",
+      "title": "Практическое руководство по агентным workflow",
+      "summary": "Архитектура, примеры реализации и сравнение подходов к построению надёжных AI-агентов.",
+      "sourceId": "Engineering notes · demo",
+      "sourceType": "RSS",
+      "publishedAt": "2026-10-29T18:05:00+03:00",
+      "category": "AI Agents",
+      "priority": "medium",
+      "reviewStatus": "new",
+      "collections": [
+        "agent_tools"
+      ],
+      "interesting": false,
+      "favorite": false,
+      "digestSelected": true,
+      "verified": false,
+      "notes": "",
+      "why": "Может упростить исследование инструментов и подготовку небольших технических экспериментов. Практическая польза и совместимость ещё не проверены.",
+      "articleLinks": []
+    },
+    {
+      "id": "demo-005",
+      "title": "MCP: единый интерфейс для AI-инструментов",
+      "summary": "Демо-разбор протокола, серверов и границ разрешений при работе с внешними инструментами.",
+      "sourceId": "MCP digest · demo",
+      "sourceType": "Telegram",
+      "publishedAt": "2026-10-29T17:30:00+03:00",
+      "category": "MCP",
+      "priority": "high",
+      "reviewReason": "Needs official source",
+      "reviewStatus": "needs_review",
+      "collections": [],
+      "interesting": true,
+      "favorite": false,
+      "digestSelected": false,
+      "verified": false,
+      "notes": "",
+      "why": "Может упростить исследование инструментов и подготовку небольших технических экспериментов. Практическая польза и совместимость ещё не проверены.",
+      "articleLinks": []
+    },
+    {
+      "id": "demo-006",
+      "title": "Обновления Codex: работа с репозиторием",
+      "summary": "Синтетический обзор: планирование задач, проверка изменений и выполнение локальных тестов.",
+      "sourceId": "Developer journal · demo",
+      "sourceType": "Website",
+      "publishedAt": "2026-10-29T17:05:00+03:00",
+      "category": "Developer Tools",
+      "priority": "high",
+      "reviewStatus": "new",
+      "collections": [],
+      "interesting": false,
+      "favorite": false,
+      "digestSelected": false,
+      "verified": false,
+      "notes": "",
+      "why": "Может упростить исследование инструментов и подготовку небольших технических экспериментов. Практическая польза и совместимость ещё не проверены.",
+      "articleLinks": []
+    },
+    {
+      "id": "demo-007",
+      "title": "Инструмент для анализа архитектуры репозитория",
+      "summary": "Демонстрационный проект для исследования структуры кода, зависимостей и границ модулей.",
+      "sourceId": "Architecture lab · demo",
+      "sourceType": "GitHub",
+      "publishedAt": "2026-10-29T16:30:00+03:00",
+      "category": "Developer Tools",
+      "priority": "low",
+      "reviewReason": "Missing documentation",
+      "reviewStatus": "needs_review",
+      "collections": [],
+      "interesting": false,
+      "favorite": false,
+      "digestSelected": false,
+      "verified": false,
+      "notes": "",
+      "why": "Может упростить исследование инструментов и подготовку небольших технических экспериментов. Практическая польза и совместимость ещё не проверены.",
+      "articleLinks": []
+    },
+    {
+      "id": "demo-008",
+      "title": "GitHub MCP server: доступ к инструментам репозитория",
+      "summary": "Пример проверки MCP-сервера: разрешения, доступные операции и безопасное подключение.",
+      "sourceId": "github / github-mcp-server",
+      "sourceType": "GitHub",
+      "publishedAt": "2026-10-29T16:05:00+03:00",
+      "category": "MCP",
+      "priority": "high",
+      "reviewReason": "AI uncertain",
+      "reviewStatus": "needs_review",
+      "collections": [
+        "mcp_skills"
+      ],
+      "interesting": false,
+      "favorite": false,
+      "digestSelected": false,
+      "verified": false,
+      "notes": "",
+      "why": "Может упростить исследование инструментов и подготовку небольших технических экспериментов. Практическая польза и совместимость ещё не проверены.",
+      "githubUrl": "https://github.com/github/github-mcp-server",
+      "articleLinks": []
+    },
+    {
+      "id": "demo-009",
+      "title": "Python: библиотека структурированной валидации",
+      "summary": "Учебная карточка о строгих схемах данных и проверке результатов генерации.",
+      "sourceId": "Python releases · demo",
+      "sourceType": "PyPI",
+      "publishedAt": "2026-10-29T15:30:00+03:00",
+      "category": "Python",
+      "priority": "medium",
+      "reviewReason": "Possible duplicate",
+      "reviewStatus": "needs_review",
+      "collections": [],
+      "interesting": false,
+      "favorite": false,
+      "digestSelected": false,
+      "verified": false,
+      "notes": "",
+      "why": "Может упростить исследование инструментов и подготовку небольших технических экспериментов. Практическая польза и совместимость ещё не проверены.",
+      "articleLinks": []
+    },
+    {
+      "id": "demo-010",
+      "title": "Dev Focus: небольшая утилита для разработчика",
+      "summary": "Синтетический пример инструмента, который помогает собирать контекст и сохранять рабочие заметки.",
+      "sourceId": "Toolbox · demo",
+      "sourceType": "RSS",
+      "publishedAt": "2026-10-29T15:05:00+03:00",
+      "category": "Developer Tools",
+      "priority": "low",
+      "reviewReason": "Possible advertisement",
+      "reviewStatus": "needs_review",
+      "collections": [],
+      "interesting": false,
+      "favorite": false,
+      "digestSelected": false,
+      "verified": false,
+      "notes": "",
+      "why": "Может упростить исследование инструментов и подготовку небольших технических экспериментов. Практическая польза и совместимость ещё не проверены.",
+      "articleLinks": []
+    },
+    {
+      "id": "demo-011",
+      "title": "Исследование: как оценивать надёжность агентов",
+      "summary": "Демо-статья о воспроизводимости, проверяемых метриках и стоимости ошибочных действий.",
+      "sourceId": "Research reading · demo",
+      "sourceType": "Website",
+      "publishedAt": "2026-10-29T14:30:00+03:00",
+      "category": "Research",
+      "priority": "medium",
+      "reviewStatus": "new",
+      "collections": [],
+      "interesting": false,
+      "favorite": false,
+      "digestSelected": false,
+      "verified": false,
+      "notes": "",
+      "why": "Может упростить исследование инструментов и подготовку небольших технических экспериментов. Практическая польза и совместимость ещё не проверены.",
+      "articleLinks": []
+    },
+    {
+      "id": "demo-012",
+      "title": "Python AI SDK: типизированный клиент",
+      "summary": "Учебный обзор SDK, обработки ошибок, ограничений и потоковых ответов.",
+      "sourceId": "SDK notebook · demo",
+      "sourceType": "PyPI",
+      "publishedAt": "2026-10-29T14:05:00+03:00",
+      "category": "Python",
+      "priority": "medium",
+      "reviewStatus": "new",
+      "collections": [],
+      "interesting": false,
+      "favorite": false,
+      "digestSelected": false,
+      "verified": false,
+      "notes": "",
+      "why": "Может упростить исследование инструментов и подготовку небольших технических экспериментов. Практическая польза и совместимость ещё не проверены.",
+      "articleLinks": []
+    }
+  ],
+  "collections": [
+    {
+      "id": "windows_automation",
+      "name": "Автоматизация Windows"
+    },
+    {
+      "id": "agent_tools",
+      "name": "Codex / Claude / Cursor"
+    },
+    {
+      "id": "mcp_skills",
+      "name": "MCP & Skills"
+    },
+    {
+      "id": "python_dev",
+      "name": "Python / Dev"
+    },
+    {
+      "id": "general_ai",
+      "name": "Общее AI"
+    }
+  ],
+  "articleTemplate": [
+    {
+      "type": "quote",
+      "text": "Ценность материала определяется тем, что вы можете проверить и применить."
+    },
+    {
+      "type": "inline_code",
+      "text": "mode = demo"
+    },
+    {
+      "type": "paragraph",
+      "text": "Этот материал написан для демонстрации TG Radar. Это синтетическая статья, а не выдержка из публикации и не подтверждённая новость."
+    },
+    {
+      "type": "heading",
+      "text": "От идеи к проверяемому инструменту"
+    },
+    {
+      "type": "paragraph",
+      "text": "{title} — повод внимательно изучить возможности и ограничения технологии. В вечернем обзоре важнее понять практическую пользу, чем собрать как можно больше ссылок. Сначала проверьте первоисточник, затем выделите небольшой воспроизводимый сценарий."
+    },
+    {
+      "type": "paragraph",
+      "text": "Хороший технический обзор отделяет обещания автора от наблюдаемых результатов. Поддержка платформы, условия лицензии и требования к ресурсам должны подтверждаться документацией. Демо-данные не заменяют такую проверку."
+    },
+    {
+      "type": "heading",
+      "text": "Что проверить на практике"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Найти официальную документацию и лицензию.",
+        "Проверить требования к Windows и версии Python.",
+        "Оценить разрешения и передачу данных.",
+        "Повторить небольшой пример в изолированной среде."
+      ]
+    },
+    {
+      "type": "code",
+      "text": "# Учебный фрагмент, не команда установки\nresult = {\"mode\": \"demo\", \"verified\": False}\nprint(result[\"mode\"])"
+    },
+    {
+      "type": "heading",
+      "text": "Границы полезного эксперимента"
+    },
+    {
+      "type": "paragraph",
+      "text": "Начните с одной задачи и заранее опишите критерий успеха. Сохраните наблюдения в личной заметке и добавьте материал в тематическую коллекцию. Если доказательств пока мало, отправьте находку на ручную проверку."
+    },
+    {
+      "type": "paragraph",
+      "text": "Автоматизация помогает с сортировкой, но окончательное решение остаётся за человеком. Доступ к инструменту не означает разрешение отправлять ему данные. Для будущих интеграций потребуется отдельная проверка разрешений."
+    },
+    {
+      "type": "heading",
+      "text": "Следующий шаг"
+    },
+    {
+      "type": "paragraph",
+      "text": "Сопоставьте технологию с текущей задачей, найдите альтернативу и запишите ограничения. Включайте в дайджест только то, что сможете объяснить и проверить. Этот текст намеренно содержит несколько разделов для проверки режима чтения и независимой прокрутки."
+    }
+  ]
+}

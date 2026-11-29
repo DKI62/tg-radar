@@ -1,0 +1,209 @@
+.interest-manager {
+  max-width: 56rem;
+}
+
+.interest-manager-header,
+.interest-row,
+.interest-row-actions,
+.interest-wizard-actions,
+.interest-wizard-actions > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.interest-manager-header,
+.interest-row,
+.interest-wizard-actions {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.interest-manager-header {
+  margin-bottom: 16px;
+  gap: 12px 24px;
+}
+
+.interest-manager-header h2 {
+  margin: 0 0 4px;
+  font-size: 18px;
+}
+
+.interest-manager p,
+.interest-stage > p,
+.interest-ai-preview > p,
+.interest-preview-groups p {
+  color: var(--muted-foreground);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.interest-list {
+  border-top: 1px solid var(--border);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.interest-row {
+  border-bottom: 1px solid var(--border);
+  padding: 12px 0;
+  gap: 8px 16px;
+}
+
+.interest-row-copy {
+  flex: 1 1 190px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.interest-row-copy h3,
+.interest-empty h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.interest-row-copy p {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  margin: 3px 0;
+}
+
+.interest-row-copy span {
+  color: var(--muted-foreground);
+  font-size: 12px;
+}
+
+.interest-row-copy .interest-enabled {
+  color: var(--primary);
+}
+
+.interest-empty {
+  padding: 20px 0;
+  border-top: 1px solid var(--border);
+}
+
+.modal-content.interest-wizard {
+  width: min(660px, calc(100vw - 32px));
+}
+
+.interest-progress {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--muted-foreground);
+}
+
+.interest-progress progress {
+  width: 100%;
+  height: 4px;
+  accent-color: var(--primary);
+}
+
+.interest-wizard form > h3 {
+  margin: 12px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+.interest-stage,
+.interest-wizard-field {
+  display: grid;
+  min-width: 0;
+  gap: 12px;
+}
+
+.interest-stage > .button,
+.interest-ai-preview > .button {
+  justify-self: start;
+  width: fit-content;
+}
+
+.interest-wizard-field {
+  gap: 4px;
+}
+
+.interest-wizard-field label {
+  margin: 0;
+  font-weight: 500;
+  color: var(--foreground);
+}
+
+.interest-wizard-field textarea {
+  width: 100%;
+  min-height: 48px;
+  resize: vertical;
+}
+
+.interest-wizard-check,
+.interest-preview-item {
+  display: flex;
+  align-items: start;
+  gap: 8px;
+  margin: 0;
+}
+
+.interest-wizard-check input,
+.interest-preview-item input {
+  flex: 0 0 auto;
+  margin-top: 4px;
+  accent-color: var(--primary);
+}
+
+.interest-recap,
+.interest-preview-groups legend,
+.interest-preview-item span,
+.interest-preview-result {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.interest-preview-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 12px 20px;
+}
+
+.interest-preview-groups fieldset {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  min-width: 0;
+  border: 0;
+  border-top: 1px solid var(--border);
+  padding: 8px 0 0;
+}
+
+.interest-preview-groups legend {
+  padding-right: 8px;
+  font-weight: 600;
+}
+
+.interest-preview-item small {
+  display: block;
+  color: var(--muted-foreground);
+}
+
+.interest-ai-preview,
+.interest-preview-result {
+  display: grid;
+  gap: 6px;
+  border-top: 1px solid var(--border);
+  padding-top: 8px;
+}
+
+.interest-error {
+  color: var(--danger);
+}
+
+.interest-wizard-actions {
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+  margin-top: 20px;
+}

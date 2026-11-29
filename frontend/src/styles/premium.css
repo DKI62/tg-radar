@@ -1,0 +1,13 @@
+.review-empty-screen { width: 100%; padding: 44px clamp(24px, 5vw, 76px) 64px; }
+.review-empty-screen > h1 { margin: 0; font-size: 28px; letter-spacing: -.02em; }
+.review-empty-screen { max-width: 1200px; margin: 0 auto; }
+.review-empty { max-width: 410px; margin: clamp(48px, 9vh, 100px) auto 0; text-align: center; }
+.review-radar { display: block; width: 112px; height: 112px; margin: 0 auto; stroke: #42655f; stroke-width: 1; }
+.review-radar-center { fill: #203c36; stroke: #5bd0b6; stroke-width: 1.5; }
+.review-radar-check { stroke: #baf3e6; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.review-empty h2 { margin: 18px 0 10px; font-size: 21px; }
+.review-empty p { color: var(--muted-foreground); line-height: 1.65; margin: 0 0 24px; }
+.digest-screen .page-intro > strong { display: block; margin-top: 12px; font-size: 17px; }
+.digest-screen .digest-item { animation: none; }
+.digest-screen .digest-item .pipeline-article { text-align: left; white-space: normal; overflow-wrap: anywhere; }
+@media (max-width: 1100px) { .review-empty-screen { padding: 32px 28px 56px; } }

@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tg-radar"
+version = "0.1.0"
+description = "TG Radar local desktop reader with manual public-source collection"
+requires-python = ">=3.12"
+dependencies = ["pywebview==6.2.1", "Telethon==1.45.0"]
+
+[tool.setuptools.packages.find]
+where = ["backend"]
+[tool.setuptools.package-data]
+tg_radar = ["demo_seed.json", "source_catalog.json"]

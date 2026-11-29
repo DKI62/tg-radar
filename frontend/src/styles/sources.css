@@ -1,0 +1,176 @@
+.source-catalog {
+  display: grid;
+  gap: 16px;
+  margin: 24px 0 36px;
+}
+.public-source {
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--card);
+  min-width: 0;
+}
+.public-source-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.public-source-heading h2 {
+  margin: 0 0 4px;
+  font-size: 16px;
+}
+.public-source-heading p,
+.source-address {
+  color: var(--muted-foreground);
+  font-size: 12px;
+}
+.public-source-heading > .status-pill {
+  margin-left: auto;
+}
+.source-address {
+  overflow-wrap: anywhere;
+  margin: 15px 0;
+}
+.source-statistics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin: 18px 0;
+  font-size: 12px;
+}
+.source-statistics dt {
+  color: var(--muted-foreground);
+  margin-bottom: 6px;
+}
+.source-statistics dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.public-source-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.public-source-actions > :first-child {
+  margin-right: auto;
+}
+.demo-sources-heading {
+  font-size: 16px;
+  color: var(--muted-foreground);
+}
+.source-form-dialog {
+  width: min(590px, calc(100vw - 28px));
+}
+.source-form {
+  display: grid;
+  gap: 14px;
+  margin-top: 22px;
+}
+.source-form label {
+  display: grid;
+  margin: 0;
+  gap: 7px;
+  font-size: 13px;
+}
+.source-form input,
+.source-form .select-trigger {
+  width: 100%;
+  background: var(--background);
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 10px 12px;
+  min-height: 40px;
+}
+.source-form small,
+.source-form .muted {
+  color: var(--muted-foreground);
+  font-size: 11px;
+}
+.source-error {
+  color: #efb19d;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.source-error:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 4px;
+}
+.real-scan-counts {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 0;
+  font-size: 12px;
+  color: var(--muted-foreground);
+}
+.real-scan-counts b {
+  color: var(--foreground);
+  margin-left: 5px;
+}
+.real-scan-results {
+  max-height: 170px;
+  overflow-y: auto;
+  font-size: 12px;
+}
+.real-scan-results > div {
+  border-top: 1px solid var(--border);
+  padding: 9px 0;
+}
+.real-scan-results span {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted-foreground);
+}
+.real-scan-results p {
+  margin: 5px 0 0;
+}
+.real-scan-terminal {
+  position: absolute;
+  top: 42%;
+  right: 14%;
+  color: var(--primary);
+}
+.real-scan-dialog .scan-typography {
+  max-width: 85%;
+}
+.real-scan-dialog .scan-phase {
+  font-size: 16px;
+}
+@media (max-width: 1000px) {
+  .source-statistics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .public-source {
+    padding: 17px;
+  }
+}
+@media (max-width: 600px) {
+  .public-source-heading {
+    flex-wrap: wrap;
+  }
+  .public-source-heading > .status-pill {
+    margin-left: 0;
+  }
+  .real-scan-counts {
+    flex-wrap: wrap;
+  }
+  .real-scan-dialog .scan-bottom {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
+.telegram-settings { margin: 20px 0; }
+.telegram-heading { display: flex; gap: 12px; align-items: center; }
+.telegram-heading h2, .telegram-heading p { margin: 0 0 4px; }
+.telegram-heading .status-pill { margin-left: auto; }
+.telegram-fields { display: grid; grid-template-columns: repeat(auto-fit,minmax(180px,1fr)); gap: 12px; }
+.telegram-settings form { display: grid; gap: 16px; }
+.telegram-settings label { display: grid; gap: 8px; margin: 12px 0; }
+.telegram-channels { max-height: 480px; overflow-y: auto; }
+.telegram-channel { padding: 8px 0; border-top: 1px solid var(--border, #29323c); }
+.telegram-channel label { display: flex; align-items: center; gap: 12px; }
+.telegram-channel small { display: block; color: var(--text-secondary, #98a5b3); margin-top: 4px; }
+.telegram-channel input[type=checkbox] { width: 18px; height: 18px; }
+.telegram-permission { font-size: 12px; color: var(--text-secondary, #98a5b3); }
