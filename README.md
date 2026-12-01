@@ -13,7 +13,7 @@ TG Radar is a portable Windows app that collects, filters and analyzes publicati
 ## From sources to a digest
 
 1. In **Sources**, add feeds and GitHub repositories. For Telegram, get your own API ID and hash at [my.telegram.org](https://my.telegram.org), sign in from TG Radar, and select channels. Click **Collect news**.
-2. In **Settings → Interests**, describe the topics you want, set priorities and exclusions, and add positive or negative examples. The local prefilter screens obvious noise and ranks candidates before a model request. A low preliminary score alone does not exclude a publication from AI analysis.
+2. In **Settings → Interests**, describe the topics you want, set priorities and exclusions, and add positive or negative examples. The local prefilter screens obvious noise and prioritizes publications for AI analysis. A low preliminary score alone does not exclude a publication from AI analysis.
 3. Read the available original in Reader, organize material in **Collections**, and resolve ambiguous results in **Review**. In **Digest**, choose brief or full context and use **Copy for analysis** or export Markdown or JSON.
 
 | Offline demo — Interests | Offline demo — Digest |
@@ -22,10 +22,10 @@ TG Radar is a portable Windows app that collects, filters and analyzes publicati
 
 ## AI analysis and routing
 
-Use **AI Control Center → Providers** to check connections, then **Processing → Start AI analysis** to run a selected batch. Ollama requires a separate local service and model. OpenRouter supports **Auto Free** using confirmed zero-price routes, with an optional local fallback. Budget mode requires explicit authorization and applies request cost limits. Groq, Google Gemini, an existing OmniRoute gateway and compatible HTTPS APIs are available for manual selection. Provider quotas, costs and model capabilities vary.
+Use **AI Control Center → Providers** to check connections, then **Processing → Start AI analysis** to run a selected batch. Ollama requires a separate local service and model. TG Radar’s **Auto Free** mode uses OpenRouter models with confirmed zero pricing, with optional fallback to Ollama. Budget mode requires explicit authorization and applies request cost limits. Groq, Google Gemini, an existing OmniRoute gateway and compatible HTTPS APIs are available for manual selection. Provider quotas, costs and model capabilities vary.
 
-- The v5 utility index uses **relevance (45%)**, **practical value (35%)** and **information gain (20%)**. Reader shows the criteria, route and reason. Human decisions remain available.
-- Model responses undergo strict JSON validation. Quotes are checked against the saved source. Unsupported output can be sent for review. Quote matching establishes source support. Independent fact-checking is a separate task.
+- The utility index uses **relevance (45%)**, **practical value (35%)** and **information gain (20%)**. Reader shows the criteria, route and reason. Human decisions remain available.
+- AI responses undergo strict JSON validation, and quotes are checked against the saved source. Unsupported output can be sent for review. Independent fact-checking goes beyond confirming that a quote appears in the source.
 - Output budgets adapt to model limits and previous responses. Only eligible routes can retry a truncated response, within the applicable limits. A failed reanalysis preserves the previous result.
 - SQLite keeps the queue and results across restarts. **Processing** supports pausing, resuming and stopping after the current task. Cloud analysis requires explicit consent and sends bounded source excerpts and interest context.
 
@@ -52,11 +52,17 @@ The frontend uses React, TypeScript, Vite and Tailwind. Python handles collectio
 
 ## Windows Portable
 
-The prebuilt Windows Portable package has not been published yet. You can [run TG Radar from source](#build-from-source).
+The prebuilt package runs without installing Python or Node.js.
 
-Use 64-bit Windows, Microsoft Edge WebView2 Evergreen Runtime and a writable NTFS folder. Extract the complete bundle and open **TG Radar.exe**. A fresh profile starts empty. **Offline demo.cmd** opens a separate synthetic profile without real source or AI requests.
+**System requirements:**
 
-SQLite, settings and history stay in `data/` beside the app. Windows DPAPI protects saved API keys and the Telegram session for the same account and machine. Close the app before moving the folder. Moving to another account or computer can require signing in again.
+- Windows 10/11 x64.
+- [Microsoft Edge WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/#download-section).
+- [Microsoft Visual C++ Redistributable x64](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist), if needed.
+
+Extract the entire archive to a writable NTFS folder and launch `TG Radar.exe`. To try the app without signing in or providing API keys, use `Offline demo.cmd`.
+
+Your profile, settings, and history are stored locally in `data/` next to the app. Windows DPAPI protects API keys and the Telegram session.
 
 ## Build from source
 
@@ -82,9 +88,7 @@ To package Portable, install the build dependencies and run the existing build s
 powershell -NoProfile -File desktop\build-portable.ps1
 ```
 
-Keep the full output directory printed by the script, including `THIRD-PARTY-NOTICES.txt` and `third-party/`. Review redistribution terms before sharing a build.
-
-## Verify
+## Testing
 
 ```powershell
 New-Item -ItemType Directory -Force .tools | Out-Null
@@ -102,12 +106,16 @@ Pop-Location
 
 The E2E server uses loopback ports 5173 and 8766. Tests create isolated synthetic profiles. The smoke flag checks launcher imports and the built UI entry point. Use the offline demo for a native WebView2 check.
 
-## Verification and limitations
+The project passed 493 automated checks:
 
-RC4 passed **302 Python tests, 136 Vitest tests and 55 Playwright scenarios**, plus TypeScript, ESLint and a production build. The Windows Portable build passed native smoke tests. RSS, Atom and GitHub Releases are covered by automated fixtures. Live RSS, Atom and GitHub collection are outside these results.
+- Python — 302 tests.
+- Vitest — 136 tests.
+- Playwright — 55 scenarios.
 
-The interface supports Russian and English. Some secondary messages still appear in Russian, and the live v5 summaries are generated in Russian. Model output and available source excerpts can be incomplete.
+TypeScript, ESLint, the production build, and application startup on Windows were also checked.
+
+TG Radar v0.1.0 is an early version under active development and may contain bugs. The interface supports Russian and English, and AI summaries are currently generated in Russian. Users should verify AI analysis results.
 
 ## License
 
-The project source is under the [MIT License](LICENSE). Dependency notices stay with their components and the build script collects Portable notices. Binary redistribution requires a separate review, including the Microsoft runtime in the CPython Windows build and applicable notices for `proxy_tools 0.1.0`.
+The source code of TG Radar is licensed under the [MIT License](LICENSE).
