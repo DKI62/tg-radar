@@ -2,7 +2,7 @@
 
 <img src="frontend/src/assets/tg-radar.png" width="80" height="80" alt="TG Radar">
 
-[Русский](README.ru.md) · [Changelog](CHANGELOG.md) · [MIT License](LICENSE)
+[Русский](README.ru.md) · [Changelog](CHANGELOG.md) · [MIT License](LICENSE) · [Releases](https://github.com/DKI62/tg-radar/releases)
 
 TG Radar is a portable Windows app that collects, filters and analyzes publications according to your interests. It supports selected Telegram channels, public RSS 2.0 and Atom feeds, and GitHub Releases.
 
@@ -51,6 +51,8 @@ flowchart LR
 The frontend uses React, TypeScript, Vite and Tailwind. Python handles collection and persistence, with Telethon for Telegram. `backend/` contains collection, migrations and AI. `frontend/` contains the UI and browser tests. `desktop/` contains the WebView2 launcher and PyInstaller packaging. `tests/` contains the Python regression suite.
 
 ## Windows Portable
+
+[**Download TG Radar**](https://github.com/DKI62/tg-radar/releases)
 
 The prebuilt package runs without installing Python or Node.js.
 
